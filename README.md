@@ -13,27 +13,18 @@ Let's connect, learn and grow together, one dashboard at a time.
 You bring the data, I'll bring the charts. 📈
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanasiddiqueofficial)
-[![Email](https://img.shields.io/badge/Email-3D3B6B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanabanosiddique92@gmail.com)
 ---
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanasiddiqueofficial)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sanabanosiddique92@gmail.com)
 
 ## 💻 Tech Stack:
 ---
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-3D3B6B?style=for-the-badge&logo=microsoft&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![DAX](https://img.shields.io/badge/DAX-8877A9?style=for-the-badge)
-![Power Query](https://img.shields.io/badge/Power_Query-8584BD?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-6A5A8E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Statistics](https://img.shields.io/badge/Statistics-3D3B6B?style=for-the-badge)
-
-
- ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-E6B800?style=for-the-badge) 
- ![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865?style=for-the-badge) 
- ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white) ![Power Query](https://img.shields.io/badge/Power_Query-1E7C74?style=for-the-badge) 
- ![Machine Learning](https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Statistics](https://img.shields.io/badge/Statistics-3D3B6B?style=for-the-badge) 
-
-
-
+![power bi](https://img.shields.io/badge/power_bi-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865?style=flat)
+![excel](https://img.shields.io/badge/excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-E6B800?style=flat)
+![Power Query](https://img.shields.io/badge/Power_Query-1E7C74?style=flat)
+![machine learning](https://img.shields.io/badge/machine_learning-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![statistics](https://img.shields.io/badge/statistics-3D3B6B?style=flat)
 
 
