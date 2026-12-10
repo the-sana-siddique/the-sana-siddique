@@ -13,12 +13,10 @@ Let's connect, learn and grow together, one dashboard at a time.
 You bring the data, I'll bring the charts. 📈
 
 ## 🌐 Socials:
----
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanasiddiqueofficial)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sanabanosiddique92@gmail.com)
 
 ## 💻 Tech Stack:
----
 ![power bi](https://img.shields.io/badge/power_bi-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865?style=flat)
 ![excel](https://img.shields.io/badge/excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
