@@ -27,3 +27,20 @@ You bring the data, I'll bring the charts. 📈
 ![statistics](https://img.shields.io/badge/statistics-3D3B6B?style=flat)
 
 
+
+
+
+## 💻 Tech Stack:
+
+![power bi](https://img.shields.io/badge/power_bi-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865?style=flat)
+![azure](https://img.shields.io/badge/azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![excel](https://img.shields.io/badge/excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![python](https://img.shields.io/badge/python-3776AB?style=flat&logo=python&logoColor=white)
+![sql](https://img.shields.io/badge/sql-4479A1?style=flat&logo=mysql&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-E6B800?style=flat)
+![Power Query](https://img.shields.io/badge/Power_Query-1E7C74?style=flat)
+![machine learning](https://img.shields.io/badge/machine_learning-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![statistics](https://img.shields.io/badge/statistics-3D3B6B?style=flat)
+
+
