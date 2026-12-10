@@ -1,4 +1,5 @@
-##🌸Hi there,
+##**🌸Hi there,**
+---
 Welcome to my little corner of GitHub!
 I'm a Computer Science student🎓and aspiring **Data Analyst** who loves turning messy data into stories people can actually use. 📊
 I’m passionate about growing in my career, picking up new tech skills, and making work life a little less overwhelming (and a lot more fun). Here, you'll find: 
