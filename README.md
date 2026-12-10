@@ -1,6 +1,6 @@
-## Hi there 👋
+##🌸Hi there,
 Welcome to my little corner of GitHub!
-I'm a Computer Science student and aspiring **Data Analyst** who loves turning messy data into stories people can actually use. 📊
+I'm a Computer Science student🎓and aspiring **Data Analyst** who loves turning messy data into stories people can actually use. 📊
 I’m passionate about growing in my career, picking up new tech skills, and making work life a little less overwhelming (and a lot more fun). Here, you'll find: 
 
 - 🛠️ Projects I’m building or contributing to
@@ -8,15 +8,17 @@ I’m passionate about growing in my career, picking up new tech skills, and mak
 - 🎯 Goal: Become a **Best Data Analyst** 
 
 Whether you're here to find useful code, or just see how someone else is figuring it all out—you’re in the right place! 🫶
+
 Let's connect, learn and grow together, one dashboard at a time.
 You bring the data, I'll bring the charts. 📈
----
+
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanasiddiqueofficial)
 [![Email](https://img.shields.io/badge/Email-3D3B6B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanabanosiddique92@gmail.com)
 ---
 
 ## 💻 Tech Stack:
+---
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-3D3B6B?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
