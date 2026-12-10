@@ -28,6 +28,12 @@ You bring the data, I'll bring the charts. 📈
 ![Statistics](https://img.shields.io/badge/Statistics-3D3B6B?style=for-the-badge)
 
 
+ ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-E6B800?style=for-the-badge) 
+ ![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865?style=for-the-badge) 
+ ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white) ![Power Query](https://img.shields.io/badge/Power_Query-1E7C74?style=for-the-badge) 
+ ![Machine Learning](https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Statistics](https://img.shields.io/badge/Statistics-3D3B6B?style=for-the-badge) 
+
+
 
 
 
